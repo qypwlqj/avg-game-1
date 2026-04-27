@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+  background: #000;
+  color: #e0d8cc;
+}
+
+.z-60 { z-index: 60; }
+.z-70 { z-index: 70; }
+
+input[type="range"] {
+  accent-color: #8B7355;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes textShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-1px); }
+  75% { transform: translateX(1px); }
+}
+
+.animate-flicker {
+  animation: flicker 3s ease-in-out infinite;
+}
+
+.animate-text-shake {
+  animation: textShake 0.15s ease-in-out 3;
+}
